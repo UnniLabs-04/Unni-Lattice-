@@ -6,7 +6,7 @@ calls. Close the tab and your work is still there when you come back.
 
 ![LATTICE](docs/screenshot.png)
 
-**Built by [UnniLabs](https://unnilabs.com) — Founder: Alan.**
+**Website: [unnilattice.site.je](https://unnilattice.site.je)** — built by **[UnniLabs](https://unnilabs.site.je)**, founded by **Alan**.
 
 ---
 
@@ -243,7 +243,10 @@ design, not a missing feature.
 
 ## Credits
 
-LATTICE was built by **UnniLabs**, founded by **Alan**.
+LATTICE was built by **UnniLabs** ([unnilabs.site.je](https://unnilabs.site.je)), founded by **Alan**.
+
+- **Product site:** [unnilattice.site.je](https://unnilattice.site.je)
+- **Company site:** [unnilabs.site.je](https://unnilabs.site.je)
 
 © 2026 UnniLabs. All rights reserved.
 

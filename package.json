@@ -3,6 +3,12 @@
   "private": true,
   "version": "0.10.0",
   "description": "LATTICE — a local-first workspace for documents, databases and projects.",
+  "homepage": "https://unnilattice.site.je",
+  "author": "UnniLabs (https://unnilabs.site.je)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UnniLabs-04/Unni-Lattice-.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
