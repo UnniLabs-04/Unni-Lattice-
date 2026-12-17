@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# TypeScript incremental build state
+*.tsbuildinfo
+
+# Compiled JS that `tsc` may emit next to sources — never commit these,
+# they shadow the real .ts/.tsx files during resolution.
+src/**/*.js
+vite.config.js
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env / secrets
+.env
+.env.local
+.env.*.local
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local QA artefacts
+.qa/
+tests/.build/
+
+# Stray full-page screenshots captured during manual checks
+shot-*.png

@@ -1,0 +1,4 @@
+# SPA fallback for Cloudflare Pages and Netlify.
+# Vite copies `public/` into `dist/`, so this lands at the site root.
+# Without it, refreshing /w/<id>/documents returns a 404.
+/*    /index.html   200
